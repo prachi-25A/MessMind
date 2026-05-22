@@ -1,0 +1,192 @@
+complaint_text,sentiment,category
+Food quality is terrible,Negative,Food Quality
+Paneer was amazing today,Positive,Food Quality
+Mess floor is very dirty,Negative,Hygiene
+Excellent biryani served,Positive,Food Quality
+Food came 30 minutes late,Negative,Delay
+Staff member was very rude,Negative,Staff Behavior
+Mess is extremely clean,Positive,Hygiene
+Great service from the staff,Positive,Staff Behavior
+Water was not cold,Negative,Infrastructure
+Rice was properly cooked,Positive,Food Quality
+Tables are not cleaned properly,Negative,Hygiene
+Fantastic dessert today,Positive,Food Quality
+Lunch got delayed by 1 hour,Negative,Delay
+Staff delivered food quickly,Positive,Staff Behavior
+Rotten vegetables used,Negative,Food Quality
+The facility is amazing,Positive,Infrastructure
+Food tastes like soap,Negative,Food Quality
+Utensils are not clean,Negative,Hygiene
+Excellent work by staff,Positive,Staff Behavior
+Breakfast was late,Negative,Delay
+Cooker was impolite,Negative,Staff Behavior
+Vegetable quality improved,Positive,Food Quality
+Bathroom facilities are bad,Negative,Infrastructure
+Fantastic meal preparation,Positive,Food Quality
+Food served cold,Negative,Food Quality
+Power outage during lunch,Negative,Infrastructure
+Staff helped me quickly,Positive,Staff Behavior
+Sambar taste was off,Negative,Food Quality
+Flies in the dining area,Negative,Hygiene
+Dosa was perfectly made,Positive,Food Quality
+Delay in breakfast service,Negative,Delay
+Mess is spotless today,Positive,Hygiene
+Food was amazing yesterday,Positive,Food Quality
+Vegetables smell bad,Negative,Food Quality
+Great atmosphere in mess,Positive,Infrastructure
+Salt content too high,Negative,Food Quality
+Staff treats students well,Positive,Staff Behavior
+Bathroom doors are broken,Negative,Infrastructure
+Curry was delicious,Positive,Food Quality
+Utensils were dirty,Negative,Hygiene
+Lunch service delayed,Negative,Delay
+Amazing food quality,Positive,Food Quality
+Cockroaches found in food,Negative,Hygiene
+Biryani preparation was good,Positive,Food Quality
+Meal timing is poor,Negative,Delay
+Excellent mess management,Positive,Staff Behavior
+Food preparation area is dirty,Negative,Hygiene
+Parathas were soft and tasty,Positive,Food Quality
+No clean spoons available,Negative,Hygiene
+Friendly staff behavior,Positive,Staff Behavior
+Breakfast taste is terrible,Negative,Food Quality
+Fan not working in dining,Negative,Infrastructure
+Soya chunks were spoiled,Negative,Food Quality
+Food served on time,Positive,Delay
+Mess infrastructure is modern,Positive,Infrastructure
+Dal was underseasoned,Negative,Food Quality
+Staff members are helpful,Positive,Staff Behavior
+Vegetables are fresh today,Positive,Food Quality
+Lunch was delayed again,Negative,Delay
+Water filters not working,Negative,Infrastructure
+Food taste has improved,Positive,Food Quality
+Dishes not washed properly,Negative,Hygiene
+Great meal quality,Positive,Food Quality
+Mess is very unhygienic,Negative,Hygiene
+Dinner was too late,Negative,Delay
+Raita preparation was excellent,Positive,Food Quality
+Chapati was hard,Negative,Food Quality
+Staff member helped me,Positive,Staff Behavior
+Rice and dal quality poor,Negative,Food Quality
+Vegetables seem fresh,Positive,Food Quality
+Serving utensils are old,Negative,Infrastructure
+Food presentation improved,Positive,Food Quality
+Chicken was undercooked,Negative,Food Quality
+Mess looks beautiful,Positive,Infrastructure
+Food consistency is bad,Negative,Food Quality
+Lighting in mess is good,Positive,Infrastructure
+Pulao was amazing,Positive,Food Quality
+No hot water available,Negative,Infrastructure
+Staff refused to help,Negative,Staff Behavior
+Khichdi was properly made,Positive,Food Quality
+Mess smells bad,Negative,Hygiene
+Food quality inconsistent,Negative,Food Quality
+Tables are sticky,Negative,Hygiene
+Paneer quality declined,Negative,Food Quality
+Curd served fresh,Positive,Food Quality
+Lunch came at 3 PM,Negative,Delay
+Aloo gobi was well made,Positive,Food Quality
+Rats seen in kitchen,Negative,Hygiene
+Beverages are excellent,Positive,Food Quality
+Food served cold frequently,Negative,Food Quality
+Serving counter very clean,Positive,Hygiene
+Vegetables look stale,Negative,Food Quality
+Dessert quality is high,Positive,Food Quality
+Breakfast delayed 45 minutes,Negative,Delay
+Mess has good ambiance,Positive,Infrastructure
+Food portions are small,Negative,Food Quality
+Rice appears old,Negative,Food Quality
+Staff is always polite,Positive,Staff Behavior
+Curry had insects,Negative,Hygiene
+Onion quality is poor,Negative,Food Quality
+Meals taste homemade,Positive,Food Quality
+Service time is slow,Negative,Delay
+Cooker is very friendly,Positive,Staff Behavior
+Plates have scratches,Negative,Infrastructure
+Sambar has good taste,Positive,Food Quality
+No proper ventilation,Negative,Infrastructure
+Papadum was tasty,Positive,Food Quality
+Vegetable dal was burnt,Negative,Food Quality
+Mess staff very cooperative,Positive,Staff Behavior
+Chicken quality declined,Negative,Food Quality
+Cutlery always clean,Positive,Hygiene
+Food was fresh today,Positive,Food Quality
+Lunch containers dirty,Negative,Hygiene
+Yogurt quality excellent,Positive,Food Quality
+Flour quality is bad,Negative,Food Quality
+Mess manager very helpful,Positive,Staff Behavior
+Food had hair,Negative,Hygiene
+Noodles taste great,Positive,Food Quality
+Delivery time exceeded,Negative,Delay
+Mess is well organized,Positive,Infrastructure
+Beans were stale,Negative,Food Quality
+Staff cleaned mess well,Positive,Hygiene
+Tomato quality poor,Negative,Food Quality
+Seasonal vegetables good,Positive,Food Quality
+Dishwashing area dirty,Negative,Hygiene
+Masala was too strong,Negative,Food Quality
+Cooking skills improved,Positive,Staff Behavior
+Meat quality suspect,Negative,Food Quality
+Vegetable preservation bad,Negative,Food Quality
+Breakfast on time today,Positive,Delay
+Waste management poor,Negative,Infrastructure
+Momos taste excellent,Positive,Food Quality
+No hygiene maintenance,Negative,Hygiene
+Spice level perfect,Positive,Food Quality
+Potato quality declined,Negative,Food Quality
+Friendly mess supervisor,Positive,Staff Behavior
+Food contaminated,Negative,Hygiene
+Chutney preparation good,Positive,Food Quality
+Lunch timing terrible,Negative,Delay
+Mess looks hygienic,Positive,Hygiene
+Gravy was too thick,Negative,Food Quality
+Pulses quality excellent,Positive,Food Quality
+Kitchen staff rude,Negative,Staff Behavior
+Preparation time too long,Negative,Delay
+Mess infrastructure modern,Positive,Infrastructure
+Lettuce was wilted,Negative,Food Quality
+Food safety improved,Positive,Hygiene
+Cashew curry amazing,Positive,Food Quality
+Cabbage looked spoiled,Negative,Food Quality
+Staff member was helpful,Positive,Staff Behavior
+Dining tables sticky,Negative,Hygiene
+Mushroom quality great,Positive,Food Quality
+Spinach was mushy,Negative,Food Quality
+Mess air conditioning works,Positive,Infrastructure
+Spoon fell on floor,Negative,Hygiene
+Cottage cheese fresh,Positive,Food Quality
+Lentils undercooked,Negative,Food Quality
+Mess very friendly,Positive,Staff Behavior
+Food had bad smell,Negative,Food Quality
+Nutrition content good,Positive,Food Quality
+Dinner served late,Negative,Delay
+Cooktop very clean,Positive,Hygiene
+Chickpea quality poor,Negative,Food Quality
+Fork spoon fine quality,Positive,Infrastructure
+Chickpea dal excellent,Positive,Food Quality
+Carrot was half rotten,Negative,Food Quality
+Manager is cooperative,Positive,Staff Behavior
+Food had unusual taste,Negative,Food Quality
+Beverage taste improved,Positive,Food Quality
+Lunch timing was late,Negative,Delay
+Mess cleanliness perfect,Positive,Hygiene
+Bean sprouts fresh,Positive,Food Quality
+Cleaning staff efficient,Positive,Staff Behavior
+Salt was missing,Negative,Food Quality
+Waste in food,Negative,Hygiene
+Taste profile consistent,Positive,Food Quality
+Ginger quality poor,Negative,Food Quality
+Mess appears clean,Positive,Hygiene
+Garlic fresh quality,Positive,Food Quality
+Oil smells rancid,Negative,Food Quality
+Staff super helpful,Positive,Staff Behavior
+Food had foreign object,Negative,Hygiene
+Gravy color excellent,Positive,Food Quality
+Utensil quality poor,Negative,Infrastructure
+Meal temperature good,Positive,Food Quality
+Delayed breakfast again,Negative,Delay
+Mess has good lighting,Positive,Infrastructure
+Milk quality declined,Negative,Food Quality
+Hygiene level improved,Positive,Hygiene
+Water quality excellent,Positive,Infrastructure
+Rice quality declined,Negative,Food Quality

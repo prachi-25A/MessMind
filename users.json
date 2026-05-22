@@ -1,0 +1,49 @@
+{
+  "2203871": {
+    "full_name": "Tanveen Kaur Madaan",
+    "password": "scrypt:32768:8:1$H2G6xT30SsLK2Zqf$4f83a14ee59ebe95454e698d0f8cf8519a5395c3657159ff436a75f2154b13dcc499cf80326e7e028bc86f508c2d7288c30b1deb0ae0e3bd8584d9d68f14924a",
+    "role": "student"
+  },
+  "2203872": {
+    "full_name": "Chetan",
+    "password": "scrypt:32768:8:1$AnQ9rLcbyWdW18pL$c2ca5329302acbca4d6ea5fc6d73bb840a61715d6d3d2ea0289c0a8943f44ea1e566cbcbca673284bd5d7cd050f451234ae70f0cd7a5741b8a450e7be34c25ba",
+    "role": "manager"
+  },
+  "2203873": {
+    "full_name": "Chetan",
+    "password": "scrypt:32768:8:1$rBJWa8rsD082iy9a$2a69dd18e02d841a0687070c325115c980ac22439104696d0343011bf4ca84494a5706b6a05cd7540d266332dfd938263b09dee9ccf7e08b4bfc08310153100e",
+    "role": "manager"
+  },
+  "2203870": {
+    "full_name": "Prachi Yash",
+    "password": "scrypt:32768:8:1$RKMC2E2YWtnVwDNN$85de194be1931b22429540741d8e85fd94ead390bb7eba908175c20ec7ba8a5882209ffc91956e44ff8945f02037f389a36be5944e0c5547ed7eaafa99b4846a",
+    "role": "student"
+  },
+  "1": {
+    "full_name": "Seema",
+    "password": "scrypt:32768:8:1$vQWfZgczfLTBpR9e$8e8062a4dc34ca82c0f7564f60f054cf0f499a1c693b47487e0b9b82be5eabae657aa8bfcd12d07a1b4dfdca7e4eabceeed643771c668094ad8f64245ca218bb",
+    "role": "manager"
+  },
+  "2203869": {
+    "full_name": "Prabh",
+    "password": "scrypt:32768:8:1$WCOlxlWYBo4AYYgj$4e8d6218f8f6d23206dfd189d07ba75dd5b6f08574090ba401a648821ec7f62d60d4d9ca7195223478ca067ee853665768ba01246894c5466d88a993f90f658c",
+    "role": "student"
+  },
+  "2203879": {
+    "full_name": "Prachi",
+    "password": "scrypt:32768:8:1$QczrIRwwrJBLexBf$df63257a370dd132c6332447d35ad122cfef45e6d13d566824060bfafa49b7c46082f115a4d2627befb433692ccdc4e84ae5fe4eb80392ef720887fb79b93911",
+    "role": "student"
+  },
+  "2203880": {
+    "full_name": "Prachii",
+    "password": "scrypt:32768:8:1$kJgaxT3DtYmtnFQa$29dcfdb74af837dc1a76cd5a038a3eb95cb3bab8736b0e9ada5958df16f7affae27a2d1ce179919ab5a4d52a803c2f57f13f444d9d15ee8f81e701276c299b73",
+    "role": "student",
+    "organization": ""
+  },
+  "12": {
+    "full_name": "Chetan",
+    "password": "scrypt:32768:8:1$ncTo474IHa8Ds0Y4$4ac3d99584c1c52c9033e31898931585172e7d987f786c0c65bb2ac89d4d2f8ead9705902b3baed049047c191dd7e386675a16cc776c53118ca9653026c4320b",
+    "role": "manager",
+    "organization": "GNDEC"
+  }
+}
